@@ -1,0 +1,138 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:850px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.title{
+    width:320px;
+    margin:auto;
+    text-align:center;
+    background:rgb(229, 145, 225);
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+    padding:15px;
+    border-radius:40px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.login-box{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:50px;
+    gap:40px;
+}
+
+.image-section{
+    flex:1;
+    text-align:center;
+}
+
+.image-section img{
+    object-fit:cover;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.form-section{
+    flex:1;
+}
+
+.input-box{
+    position:relative;
+    margin-bottom:30px;
+}
+
+.input-box input{
+    width:100%;
+    border:none;
+    border-bottom:2px solid rgb(202, 202, 239);
+    padding:12px 40px 12px 5px;
+    font-size:15px;
+    outline:none;
+    background:transparent;
+}
+
+.login-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:35px;
+    background:rgb(229, 145, 225);
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+.login-btn a{
+    color: white;
+    text-decoration: none;
+}
+
+.login-btn:hover{
+    transform:scale(1.05);
+}
+
+.links{
+    display:flex;
+    justify-content:space-between;
+    margin-top:15px;
+}
+
+.links a{
+    text-decoration:none;
+    color:#444;
+    font-size:15px;
+}
+.error{
+    color:#d8000c;
+    margin-top:20px;
+    text-align:center;
+    font-weight:bold;
+}
+
+
+.links a:hover{
+    color:rgb(229, 145, 225);
+}
+
+
+@media(max-width:768px){
+
+    .container{
+        width:95%;
+        padding:20px;
+    }
+
+    .login-box{
+        flex-direction:column;
+    }
+
+    .image-section img{
+        width:180px;
+        height:180px;
+    }
+
+    .title{
+        width:100%;
+        font-size:22px;
+    }
+}
