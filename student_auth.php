@@ -2,7 +2,6 @@
 
 session_start();
 include "db.php";
-
 $student_id = $_POST['student_id'];
 $password = $_POST['password'];
 
